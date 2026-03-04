@@ -1,0 +1,24 @@
+﻿@import "tailwindcss";
+@source "../**/*.{js,ts,jsx,tsx,mdx}";
+
+/* =============================
+   Variables globales
+============================= */
+
+:root {
+  --color-primary: #f4d35e;
+}
+
+/* =============================
+   estilos base
+============================= */
+
+body {
+  background-color: #ffffff;
+  color: #111827;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}

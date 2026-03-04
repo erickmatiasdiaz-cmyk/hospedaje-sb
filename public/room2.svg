@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Habitacion 2">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g2)"/>
+  <rect x="140" y="500" width="920" height="200" rx="26" fill="#7c2d12" opacity="0.2"/>
+  <rect x="180" y="350" width="430" height="160" rx="18" fill="#fdba74"/>
+  <rect x="650" y="260" width="360" height="260" rx="18" fill="#fed7aa"/>
+  <rect x="680" y="200" width="300" height="30" rx="10" fill="#ea580c" opacity="0.4"/>
+  <text x="120" y="120" fill="#7c2d12" font-size="56" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Habitacion Familiar</text>
+</svg>
